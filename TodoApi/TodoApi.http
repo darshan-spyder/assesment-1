@@ -1,0 +1,33 @@
+@TodoApi_HostAddress = http://localhost:5132
+
+GET {{TodoApi_HostAddress}}/todos
+Accept: application/json
+
+###
+
+POST {{TodoApi_HostAddress}}/todos
+Content-Type: application/json
+
+{
+  "title": "Learn React",
+  "completed": false,
+  "userId": 1
+}
+
+###
+
+PUT {{TodoApi_HostAddress}}/todos/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Updated Todo",
+  "completed": true,
+  "userId": 1
+}
+
+###
+
+DELETE {{TodoApi_HostAddress}}/todos/1
+
+###
